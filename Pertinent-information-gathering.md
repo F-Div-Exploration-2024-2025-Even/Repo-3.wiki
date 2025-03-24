@@ -34,17 +34,10 @@
  *Limited Adjustability:* Many models lack smooth speed and angle control.  
 
 
+
 ---
 
-3. Components & Mechanisms  
-
- *Mechanical Components:*  
-- *Dual-Wheel Launcher* – Spins the ball at controlled speeds.  
-- *Geneva Wheel Feeder* – Ensures timed ball release.  
-- *Lead Screw Mechanism* – Adjusts the launching angle (0° to 60°).  
----
-
-## 4. Observations from Local Market & Online Stores  
+## 3. Observations from Local Market & Online Stores  
 
 | *Category*       | *Findings* |
 |--------------------|-------------|
@@ -53,7 +46,7 @@
 | *Hardware*       | Aluminum preferred for lightweight frame. Bearings, rollers, and pulleys available. |
 ---
 
-## 7. References  
+## 4. References  
 
 1. *Research Papers & Websites:*  
    - “Design of Automated Cricket Ball Launcher” – International Journal of Mechanical Engineering, 2023  
@@ -66,7 +59,7 @@
 
 ---
 
-## 8. Conclusion  
+## 5. Conclusion  
 
 The *Semi-Automatic Ball Launching Cricketing Machine* is a *low-cost, portable, and effective* alternative to expensive ball launchers.  
 
